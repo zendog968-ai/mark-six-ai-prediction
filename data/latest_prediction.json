@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-16T06:56:02.669214+00:00",
+  "generated_at_utc": "2026-12-17T18:53:14.782366+00:00",
   "purpose": "僅供統計教育與實驗用途，無法可靠預測真實開獎結果。",
-  "target_draw": 26133,
-  "target_date": "2026-12-17",
-  "history_records": 266,
+  "target_draw": 26134,
+  "target_date": "2026-12-19",
+  "history_records": 267,
   "latest_draw": {
-    "draw": 26132,
-    "date": "2026-12-15",
+    "draw": 26133,
+    "date": "2026-12-17",
     "main_numbers": [
-      5,
-      12,
-      23,
-      26,
-      45,
+      9,
+      35,
+      37,
+      42,
+      44,
       46
     ],
-    "special": 13,
+    "special": 43,
     "source_url": "https://www.lotteryextreme.com/marksix/results",
     "appended_to_history": true
   },
@@ -38,203 +38,203 @@
   },
   "top_weights": [
     {
-      "number": 35,
-      "relative_weight": 0.54892,
-      "random_forest_weight": 0.547607,
-      "xgboost_weight": 0.550233,
-      "kmeans_cluster": 3,
-      "ball_colour": "red"
-    },
-    {
       "number": 25,
-      "relative_weight": 0.542468,
-      "random_forest_weight": 0.538873,
-      "xgboost_weight": 0.546064,
-      "kmeans_cluster": 3,
+      "relative_weight": 0.549879,
+      "random_forest_weight": 0.544932,
+      "xgboost_weight": 0.554825,
+      "kmeans_cluster": 0,
       "ball_colour": "blue"
-    },
-    {
-      "number": 18,
-      "relative_weight": 0.525432,
-      "random_forest_weight": 0.53016,
-      "xgboost_weight": 0.520703,
-      "kmeans_cluster": 3,
-      "ball_colour": "red"
-    },
-    {
-      "number": 28,
-      "relative_weight": 0.523728,
-      "random_forest_weight": 0.519295,
-      "xgboost_weight": 0.528161,
-      "kmeans_cluster": 3,
-      "ball_colour": "green"
     },
     {
       "number": 17,
-      "relative_weight": 0.520676,
-      "random_forest_weight": 0.521108,
-      "xgboost_weight": 0.520244,
-      "kmeans_cluster": 3,
+      "relative_weight": 0.543696,
+      "random_forest_weight": 0.526626,
+      "xgboost_weight": 0.560765,
+      "kmeans_cluster": 0,
       "ball_colour": "green"
     },
     {
-      "number": 42,
-      "relative_weight": 0.515058,
-      "random_forest_weight": 0.509496,
-      "xgboost_weight": 0.520621,
-      "kmeans_cluster": 1,
-      "ball_colour": "blue"
+      "number": 28,
+      "relative_weight": 0.537736,
+      "random_forest_weight": 0.531957,
+      "xgboost_weight": 0.543515,
+      "kmeans_cluster": 0,
+      "ball_colour": "green"
     },
     {
       "number": 1,
-      "relative_weight": 0.514512,
-      "random_forest_weight": 0.511365,
-      "xgboost_weight": 0.51766,
+      "relative_weight": 0.52939,
+      "random_forest_weight": 0.515412,
+      "xgboost_weight": 0.543368,
       "kmeans_cluster": 1,
       "ball_colour": "red"
     },
     {
-      "number": 24,
-      "relative_weight": 0.512397,
-      "random_forest_weight": 0.513385,
-      "xgboost_weight": 0.51141,
+      "number": 23,
+      "relative_weight": 0.526026,
+      "random_forest_weight": 0.521043,
+      "xgboost_weight": 0.531008,
       "kmeans_cluster": 0,
       "ball_colour": "red"
-    },
-    {
-      "number": 44,
-      "relative_weight": 0.509543,
-      "random_forest_weight": 0.511608,
-      "xgboost_weight": 0.507478,
-      "kmeans_cluster": 2,
-      "ball_colour": "green"
-    },
-    {
-      "number": 49,
-      "relative_weight": 0.509252,
-      "random_forest_weight": 0.527475,
-      "xgboost_weight": 0.491029,
-      "kmeans_cluster": 1,
-      "ball_colour": "green"
-    },
-    {
-      "number": 16,
-      "relative_weight": 0.508705,
-      "random_forest_weight": 0.509932,
-      "xgboost_weight": 0.507478,
-      "kmeans_cluster": 2,
-      "ball_colour": "green"
-    },
-    {
-      "number": 30,
-      "relative_weight": 0.508141,
-      "random_forest_weight": 0.507785,
-      "xgboost_weight": 0.508497,
-      "kmeans_cluster": 2,
-      "ball_colour": "red"
-    },
-    {
-      "number": 32,
-      "relative_weight": 0.50795,
-      "random_forest_weight": 0.507433,
-      "xgboost_weight": 0.508466,
-      "kmeans_cluster": 1,
-      "ball_colour": "green"
-    },
-    {
-      "number": 4,
-      "relative_weight": 0.506536,
-      "random_forest_weight": 0.520541,
-      "xgboost_weight": 0.492531,
-      "kmeans_cluster": 0,
-      "ball_colour": "blue"
     },
     {
       "number": 40,
-      "relative_weight": 0.505557,
-      "random_forest_weight": 0.510253,
-      "xgboost_weight": 0.500862,
-      "kmeans_cluster": 3,
+      "relative_weight": 0.523584,
+      "random_forest_weight": 0.523877,
+      "xgboost_weight": 0.523292,
+      "kmeans_cluster": 0,
       "ball_colour": "red"
     },
     {
-      "number": 12,
-      "relative_weight": 0.504995,
-      "random_forest_weight": 0.509626,
-      "xgboost_weight": 0.500363,
+      "number": 2,
+      "relative_weight": 0.51406,
+      "random_forest_weight": 0.505376,
+      "xgboost_weight": 0.522744,
       "kmeans_cluster": 1,
       "ball_colour": "red"
     },
     {
+      "number": 3,
+      "relative_weight": 0.51406,
+      "random_forest_weight": 0.505376,
+      "xgboost_weight": 0.522744,
+      "kmeans_cluster": 1,
+      "ball_colour": "blue"
+    },
+    {
+      "number": 6,
+      "relative_weight": 0.513723,
+      "random_forest_weight": 0.501299,
+      "xgboost_weight": 0.526148,
+      "kmeans_cluster": 1,
+      "ball_colour": "green"
+    },
+    {
+      "number": 19,
+      "relative_weight": 0.507528,
+      "random_forest_weight": 0.506797,
+      "xgboost_weight": 0.508259,
+      "kmeans_cluster": 2,
+      "ball_colour": "red"
+    },
+    {
+      "number": 13,
+      "relative_weight": 0.505817,
+      "random_forest_weight": 0.503949,
+      "xgboost_weight": 0.507685,
+      "kmeans_cluster": 1,
+      "ball_colour": "red"
+    },
+    {
+      "number": 27,
+      "relative_weight": 0.505527,
+      "random_forest_weight": 0.506736,
+      "xgboost_weight": 0.504318,
+      "kmeans_cluster": 2,
+      "ball_colour": "green"
+    },
+    {
+      "number": 10,
+      "relative_weight": 0.50443,
+      "random_forest_weight": 0.493845,
+      "xgboost_weight": 0.515016,
+      "kmeans_cluster": 1,
+      "ball_colour": "blue"
+    },
+    {
       "number": 5,
-      "relative_weight": 0.504995,
-      "random_forest_weight": 0.509626,
-      "xgboost_weight": 0.500363,
+      "relative_weight": 0.503737,
+      "random_forest_weight": 0.508101,
+      "xgboost_weight": 0.499373,
       "kmeans_cluster": 1,
       "ball_colour": "green"
     },
     {
       "number": 26,
-      "relative_weight": 0.504995,
-      "random_forest_weight": 0.509626,
-      "xgboost_weight": 0.500363,
+      "relative_weight": 0.503737,
+      "random_forest_weight": 0.508101,
+      "xgboost_weight": 0.499373,
       "kmeans_cluster": 1,
       "ball_colour": "blue"
     },
     {
-      "number": 23,
-      "relative_weight": 0.504753,
-      "random_forest_weight": 0.48573,
-      "xgboost_weight": 0.523775,
-      "kmeans_cluster": 3,
+      "number": 41,
+      "relative_weight": 0.501993,
+      "random_forest_weight": 0.495901,
+      "xgboost_weight": 0.508085,
+      "kmeans_cluster": 1,
+      "ball_colour": "blue"
+    },
+    {
+      "number": 30,
+      "relative_weight": 0.501672,
+      "random_forest_weight": 0.494174,
+      "xgboost_weight": 0.50917,
+      "kmeans_cluster": 2,
       "ball_colour": "red"
     },
     {
+      "number": 12,
+      "relative_weight": 0.500397,
+      "random_forest_weight": 0.499358,
+      "xgboost_weight": 0.501436,
+      "kmeans_cluster": 1,
+      "ball_colour": "red"
+    },
+    {
+      "number": 36,
+      "relative_weight": 0.499364,
+      "random_forest_weight": 0.498782,
+      "xgboost_weight": 0.499947,
+      "kmeans_cluster": 1,
+      "ball_colour": "blue"
+    },
+    {
+      "number": 46,
+      "relative_weight": 0.498707,
+      "random_forest_weight": 0.501968,
+      "xgboost_weight": 0.495446,
+      "kmeans_cluster": 1,
+      "ball_colour": "red"
+    },
+    {
+      "number": 37,
+      "relative_weight": 0.497839,
+      "random_forest_weight": 0.498559,
+      "xgboost_weight": 0.49712,
+      "kmeans_cluster": 1,
+      "ball_colour": "blue"
+    },
+    {
       "number": 33,
-      "relative_weight": 0.503468,
-      "random_forest_weight": 0.497408,
-      "xgboost_weight": 0.509527,
+      "relative_weight": 0.496841,
+      "random_forest_weight": 0.489654,
+      "xgboost_weight": 0.504029,
+      "kmeans_cluster": 3,
+      "ball_colour": "green"
+    },
+    {
+      "number": 44,
+      "relative_weight": 0.495105,
+      "random_forest_weight": 0.493627,
+      "xgboost_weight": 0.496584,
+      "kmeans_cluster": 1,
+      "ball_colour": "green"
+    },
+    {
+      "number": 11,
+      "relative_weight": 0.492904,
+      "random_forest_weight": 0.494599,
+      "xgboost_weight": 0.491209,
       "kmeans_cluster": 0,
       "ball_colour": "green"
     },
     {
-      "number": 41,
-      "relative_weight": 0.501913,
-      "random_forest_weight": 0.495963,
-      "xgboost_weight": 0.507864,
-      "kmeans_cluster": 1,
-      "ball_colour": "blue"
-    },
-    {
-      "number": 37,
-      "relative_weight": 0.501564,
-      "random_forest_weight": 0.499292,
-      "xgboost_weight": 0.503835,
+      "number": 21,
+      "relative_weight": 0.491633,
+      "random_forest_weight": 0.494618,
+      "xgboost_weight": 0.488648,
       "kmeans_cluster": 2,
-      "ball_colour": "blue"
-    },
-    {
-      "number": 22,
-      "relative_weight": 0.498696,
-      "random_forest_weight": 0.487404,
-      "xgboost_weight": 0.509989,
-      "kmeans_cluster": 1,
-      "ball_colour": "green"
-    },
-    {
-      "number": 13,
-      "relative_weight": 0.497414,
-      "random_forest_weight": 0.495628,
-      "xgboost_weight": 0.499199,
-      "kmeans_cluster": 1,
-      "ball_colour": "red"
-    },
-    {
-      "number": 43,
-      "relative_weight": 0.496547,
-      "random_forest_weight": 0.499055,
-      "xgboost_weight": 0.494039,
-      "kmeans_cluster": 1,
       "ball_colour": "green"
     }
   ],
@@ -242,153 +242,57 @@
     {
       "set_index": 1,
       "numbers": [
-        12,
-        16,
+        3,
+        23,
         25,
-        32,
-        33,
-        35
+        28,
+        30,
+        41
       ],
-      "odd_count": 3,
-      "number_sum": 153,
-      "consecutive_pairs": 1,
+      "odd_count": 4,
+      "number_sum": 150,
+      "consecutive_pairs": 0,
       "recommendation_format": "6+1",
-      "special_number": 18,
+      "special_number": 17,
       "special_number_note": "以同一主號模型排序選出的不重複研究用特別號碼",
       "number_colours": [
-        "red",
-        "green",
-        "blue",
-        "green",
-        "green",
-        "red"
-      ],
-      "main_colour_counts": {
-        "red": 2,
-        "blue": 1,
-        "green": 3
-      },
-      "main_colour_composition": "紅色 2、藍色 1、綠色 3",
-      "special_number_colour": "red",
-      "strength_score": 0.519418,
-      "relative_strength_percent": 100,
-      "strength_label": "相對推薦強度 100%"
-    },
-    {
-      "set_index": 2,
-      "numbers": [
-        4,
-        12,
-        22,
-        28,
-        35,
-        42
-      ],
-      "odd_count": 1,
-      "number_sum": 143,
-      "consecutive_pairs": 0,
-      "recommendation_format": "6",
-      "number_colours": [
         "blue",
         "red",
-        "green",
+        "blue",
         "green",
         "red",
         "blue"
       ],
       "main_colour_counts": {
         "red": 2,
-        "blue": 2,
-        "green": 2
+        "blue": 3,
+        "green": 1
       },
-      "main_colour_composition": "紅色 2、藍色 2、綠色 2",
-      "strength_score": 0.516322,
-      "relative_strength_percent": 99,
-      "strength_label": "相對推薦強度 99%"
+      "main_colour_composition": "紅色 2、藍色 3、綠色 1",
+      "special_number_colour": "green",
+      "strength_score": 0.521894,
+      "relative_strength_percent": 100,
+      "strength_label": "相對推薦強度 100%"
     },
     {
-      "set_index": 3,
+      "set_index": 2,
       "numbers": [
-        12,
-        13,
-        18,
-        24,
-        26,
-        35
-      ],
-      "odd_count": 2,
-      "number_sum": 128,
-      "consecutive_pairs": 1,
-      "recommendation_format": "6",
-      "number_colours": [
-        "red",
-        "red",
-        "red",
-        "red",
-        "blue",
-        "red"
-      ],
-      "main_colour_counts": {
-        "red": 5,
-        "blue": 1,
-        "green": 0
-      },
-      "main_colour_composition": "紅色 5、藍色 1、綠色 0",
-      "strength_score": 0.515692,
-      "relative_strength_percent": 99,
-      "strength_label": "相對推薦強度 99%"
-    },
-    {
-      "set_index": 4,
-      "numbers": [
+        1,
+        5,
         17,
-        18,
-        22,
-        23,
-        28,
-        40
+        25,
+        41,
+        44
       ],
-      "odd_count": 2,
-      "number_sum": 148,
-      "consecutive_pairs": 2,
-      "recommendation_format": "6",
-      "number_colours": [
-        "green",
-        "red",
-        "green",
-        "red",
-        "green",
-        "red"
-      ],
-      "main_colour_counts": {
-        "red": 3,
-        "blue": 0,
-        "green": 3
-      },
-      "main_colour_composition": "紅色 3、藍色 0、綠色 3",
-      "strength_score": 0.51314,
-      "relative_strength_percent": 99,
-      "strength_label": "相對推薦強度 99%"
-    },
-    {
-      "set_index": 5,
-      "numbers": [
-        4,
-        16,
-        28,
-        30,
-        37,
-        43
-      ],
-      "odd_count": 2,
-      "number_sum": 158,
+      "odd_count": 5,
+      "number_sum": 133,
       "consecutive_pairs": 0,
       "recommendation_format": "6",
       "number_colours": [
-        "blue",
-        "green",
-        "green",
         "red",
+        "green",
+        "green",
+        "blue",
         "blue",
         "green"
       ],
@@ -398,9 +302,105 @@
         "green": 3
       },
       "main_colour_composition": "紅色 1、藍色 2、綠色 3",
-      "strength_score": 0.507537,
+      "strength_score": 0.520633,
+      "relative_strength_percent": 100,
+      "strength_label": "相對推薦強度 100%"
+    },
+    {
+      "set_index": 3,
+      "numbers": [
+        1,
+        12,
+        23,
+        28,
+        36,
+        44
+      ],
+      "odd_count": 2,
+      "number_sum": 144,
+      "consecutive_pairs": 0,
+      "recommendation_format": "6",
+      "number_colours": [
+        "red",
+        "red",
+        "red",
+        "green",
+        "blue",
+        "green"
+      ],
+      "main_colour_counts": {
+        "red": 3,
+        "blue": 1,
+        "green": 2
+      },
+      "main_colour_composition": "紅色 3、藍色 1、綠色 2",
+      "strength_score": 0.51467,
+      "relative_strength_percent": 99,
+      "strength_label": "相對推薦強度 99%"
+    },
+    {
+      "set_index": 4,
+      "numbers": [
+        5,
+        13,
+        17,
+        27,
+        41,
+        46
+      ],
+      "odd_count": 5,
+      "number_sum": 149,
+      "consecutive_pairs": 0,
+      "recommendation_format": "6",
+      "number_colours": [
+        "green",
+        "red",
+        "green",
+        "green",
+        "blue",
+        "red"
+      ],
+      "main_colour_counts": {
+        "red": 2,
+        "blue": 1,
+        "green": 3
+      },
+      "main_colour_composition": "紅色 2、藍色 1、綠色 3",
+      "strength_score": 0.509913,
       "relative_strength_percent": 98,
       "strength_label": "相對推薦強度 98%"
+    },
+    {
+      "set_index": 5,
+      "numbers": [
+        1,
+        13,
+        21,
+        26,
+        27,
+        33
+      ],
+      "odd_count": 5,
+      "number_sum": 121,
+      "consecutive_pairs": 1,
+      "recommendation_format": "6",
+      "number_colours": [
+        "red",
+        "red",
+        "green",
+        "blue",
+        "green",
+        "green"
+      ],
+      "main_colour_counts": {
+        "red": 2,
+        "blue": 1,
+        "green": 3
+      },
+      "main_colour_composition": "紅色 2、藍色 1、綠色 3",
+      "strength_score": 0.505491,
+      "relative_strength_percent": 97,
+      "strength_label": "相對推薦強度 97%"
     }
   ],
   "colour_analysis": {
@@ -413,72 +413,72 @@
     },
     "interpretation": "球色是固定號碼標籤；此摘要只作描述性統計，不加入正式機率、盲測或權重治理。",
     "latest_official_draw": {
-      "draw": 26132,
-      "date": "2026-12-15",
+      "draw": 26133,
+      "date": "2026-12-17",
       "main_colour_counts": {
-        "red": 4,
-        "blue": 1,
+        "red": 2,
+        "blue": 3,
         "green": 1
       },
-      "main_colour_composition": "紅色 4、藍色 1、綠色 1",
-      "special_colour": "紅色"
+      "main_colour_composition": "紅色 2、藍色 3、綠色 1",
+      "special_colour": "綠色"
     },
     "overall": [
       {
-        "範圍": "全期數（266 期）",
+        "範圍": "全期數（267 期）",
         "球色": "紅色",
-        "正選實際球數": 578,
-        "隨機期望球數": 553.71,
-        "實際比例": 0.362155,
+        "正選實際球數": 580,
+        "隨機期望球數": 555.8,
+        "實際比例": 0.362047,
         "固定球池比例": 0.346939,
-        "與期望差異": 24.29
+        "與期望差異": 24.2
       },
       {
-        "範圍": "全期數（266 期）",
+        "範圍": "全期數（267 期）",
         "球色": "藍色",
-        "正選實際球數": 500,
-        "隨機期望球數": 521.14,
-        "實際比例": 0.313283,
+        "正選實際球數": 503,
+        "隨機期望球數": 523.1,
+        "實際比例": 0.313983,
         "固定球池比例": 0.326531,
-        "與期望差異": -21.14
+        "與期望差異": -20.1
       },
       {
-        "範圍": "全期數（266 期）",
+        "範圍": "全期數（267 期）",
         "球色": "綠色",
-        "正選實際球數": 518,
-        "隨機期望球數": 521.14,
-        "實際比例": 0.324561,
+        "正選實際球數": 519,
+        "隨機期望球數": 523.1,
+        "實際比例": 0.32397,
         "固定球池比例": 0.326531,
-        "與期望差異": -3.14
+        "與期望差異": -4.1
       }
     ],
     "recent_windows": [
       {
         "範圍": "最近 10 期",
         "球色": "紅色",
-        "正選實際球數": 22,
+        "正選實際球數": 21,
         "隨機期望球數": 20.82,
-        "實際比例": 0.366667,
+        "實際比例": 0.35,
         "固定球池比例": 0.346939,
-        "與期望差異": 1.18
+        "與期望差異": 0.18
       },
       {
         "範圍": "最近 10 期",
         "球色": "藍色",
-        "正選實際球數": 18,
-        "隨機期望球數": 19.59,
-        "實際比例": 0.3,
-        "固定球池比例": 0.326531,
-        "與期望差異": -1.59
-      },
-      {
-        "範圍": "最近 10 期",
-        "球色": "綠色",
         "正選實際球數": 20,
         "隨機期望球數": 19.59,
         "實際比例": 0.333333,
         "固定球池比例": 0.326531,
         "與期望差異": 0.41
+      },
+      {
+        "範圍": "最近 10 期",
+        "球色": "綠色",
+        "正選實際球數": 19,
+        "隨機期望球數": 19.59,
+        "實際比例": 0.316667,
+        "固定球池比例": 0.326531,
+        "與期望差異": -0.59
       },
       {
         "範圍": "最近 50 期",
@@ -492,38 +492,38 @@
       {
         "範圍": "最近 50 期",
         "球色": "藍色",
-        "正選實際球數": 101,
+        "正選實際球數": 103,
         "隨機期望球數": 97.96,
-        "實際比例": 0.336667,
+        "實際比例": 0.343333,
         "固定球池比例": 0.326531,
-        "與期望差異": 3.04
+        "與期望差異": 5.04
       },
       {
         "範圍": "最近 50 期",
         "球色": "綠色",
-        "正選實際球數": 84,
+        "正選實際球數": 82,
         "隨機期望球數": 97.96,
-        "實際比例": 0.28,
+        "實際比例": 0.273333,
         "固定球池比例": 0.326531,
-        "與期望差異": -13.96
+        "與期望差異": -15.96
       }
     ]
   },
-  "run_appended_to_history": false,
+  "run_appended_to_history": true,
   "prediction_log": {
-    "target_draw": 26133,
-    "target_date": "2026-12-17",
-    "logged": false
+    "target_draw": 26134,
+    "target_date": "2026-12-19",
+    "logged": true
   },
   "blind_test_log": {
-    "target_draw": 26133,
-    "target_date": "2026-12-17",
+    "target_draw": 26134,
+    "target_date": "2026-12-19",
     "config_version": "2026-08-20-v1",
     "locked": true
   },
   "four_config_brier_log": {
-    "target_draw": 26133,
-    "target_date": "2026-12-17",
+    "target_draw": 26134,
+    "target_date": "2026-12-19",
     "config_version": "2026-08-21-v1",
     "locked": true,
     "extended_history_records": 3421
